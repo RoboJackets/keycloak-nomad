@@ -24,7 +24,7 @@ job "keycloak" {
       consul {}
 
       config {
-        image = "quay.io/keycloak/keycloak:26.8.3"
+        image = "quay.io/keycloak/keycloak:26.8.4"
 
         force_pull = true
 
